@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚧昆象云科技｜网站维护统一提示页</title>
+    <link rel="icon" href="https://hive.forms.usercontent.microsoft/Images/9188040d-6c67-4c5b-b112-36a304b66dad/00000000-0000-0000-0003-bffd409131bf/T0RRH45M4BJGVXSCOEE2GS5JAZ/fe1565ec-02bf-4b26-800f-b6b659adee28" type="image/png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            min-height: 100vh;
+            padding-top: 60px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px 30px;
+        }
+        .main-title {
+            text-align: center;
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 32px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+        .icon-box {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 36px;
+        }
+        .icon-box img {
+            width: 300px;
+            height: 300px;
+            object-fit: contain;
+            border-radius: 16px;
+            border: 1px solid #2a2a2a;
+            background-color: #0b0b0b;
+            padding: 8px;
+        }
+        .notice-block {
+            max-width: 820px;
+            margin: 0 auto 40px;
+            padding: 28px 26px;
+            border: 1px solid #333333;
+            border-radius: 10px;
+            background-color: #0b0b0b;
+        }
+        .notice-block p {
+            margin-bottom: 16px;
+            font-size: clamp(1.02rem, 2.8vw, 1.2rem);
+            line-height: 1.85;
+        }
+        .btn-go {
+            display: inline-block;
+            background: #2563eb;
+            color: #fff;
+            padding: 12px 26px;
+            border-radius: 7px;
+            text-decoration: none;
+            margin: 10px 0 24px;
+            font-size: 1.05rem;
+            transition: background 0.24s ease;
+        }
+        .btn-go:hover {
+            background: #1d4ed8;
+        }
+        .dept-list {
+            text-align: right;
+            margin-top: 10px;
+            color: #aaaaaa;
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+        footer {
+            background-color: #165DFF;
+            color: #ffffff;
+            padding: 24px 16px;
+            text-align: center;
+            margin-top: 70px;
+        }
+        .footer-copyright {
+            margin-bottom: 10px;
+            font-size: 0.98rem;
+        }
+        footer a {
+            color: #ffffff;
+            text-decoration: underline;
+            margin: 0 6px;
+            font-size: 0.94rem;
+            transition: opacity 0.2s;
+        }
+        footer a:hover {
+            text-decoration: none;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-title">🚧网站升级维护中，请耐心等待！</h1>
+
+        <div class="icon-box">
+            <img src="https://hive.forms.usercontent.microsoft/Images/9188040d-6c67-4c5b-b112-36a304b66dad/00000000-0000-0000-0003-bffd409131bf/T0RRH45M4BJGVXSCOEE2GS5JAZ/e2181214-1cb8-4946-abad-abc5f46cd4d5" alt="昆象云科技图标">
+        </div>
+
+        <div class="notice-block">
+            <p>您好，相关网站升级维护中；</p>
+            <p>升级完成前访问相关网站都将重定向至本维护统一提示页；</p>
+            <p>ℹ️升级维护时长一般不超过7个工作日；</p>
+            <p>在此之前您可点击下方按钮访问昆象云科技官网体验更加全面的内容！</p>
+
+            <a href="https://kunxy.top" class="btn-go">访问昆象云科技官网</a>
+
+            <div class="dept-list">
+                <div>昆象云科技发展改革中心、昆象云科技电化教育中心</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-copyright">
+            © 2025‑<span id="currentYear"></span> 昆明昆象云科技有限责任公司 版权所有
+        </div>
+        <div>
+            <a href="https://kunxy.top">昆象云科技官网</a>｜
+            <a href="https://rule-portal.yongmukeji.top">昆象云科技规章制度访问指引</a>｜
+            <a href="https://yongmukeji.top">永慕智创软件工作室官网</a>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
